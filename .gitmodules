@@ -1,0 +1,3 @@
+[submodule "testgit-subsubmodule"]
+	path = testgit-subsubmodule
+	url = https://dd-gitlab.intdmz.h1.mdd/ausbildung/testgit-subsubmodule.git
